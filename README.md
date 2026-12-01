@@ -4,8 +4,9 @@
 AutoCAD, Rhino and Tekla, plus the harness that lets it touch a live project model without breaking it.
 
 Four years of BIM on real projects — interiors and joinery in India, GFRC façades in Saudi Arabia, GRC façades for a
-landmark resort in the UAE — and over two of them spent automating it with Dynamo, pyRevit and the Revit API. In June
-2026 I started turning all of it into one product. Built solo, alongside full-time work.
+landmark resort in the UAE — and over two of them spent automating it with Dynamo, pyRevit and the Revit API.
+Relievo is my own Revit automation project: I built it for my office, and my colleagues use it to produce drawings
+faster and with fewer mistakes.
 
 <!-- HERO GIF: agent builds a shop-drawing sheet in Revit from an empty sheet, 12 s, anonymised model -->
 
@@ -14,7 +15,7 @@ landmark resort in the UAE — and over two of them spent automating it with Dyn
 | **4 years** | of BIM on real projects in India, Saudi Arabia and the UAE · 2+ of them automating it |
 | **LOD 400–500** | fabrication models: GRC / GFRC panels, brackets, embeds, sockets — modelled, parameter-filled and drawn by code |
 | **1,377** | agent tools: AutoCAD 478 · Revit 431 · Tekla 245 · Rhino 223 |
-| **≈ 11,000** | commits since June 2026 (closed source; they're the green squares below) |
+| **≈ 11,000** | commits (closed source; they're the green squares below) |
 | **43,909** | tool calls through my own tools on live and test models |
 | **2,700+** | automation scripts run on real Revit / AutoCAD project models |
 | **14** | outside users since October · 27,782 field-data rows |
@@ -162,7 +163,7 @@ One Revit add-in, driven from Relievo panels — no ribbon clutter inside Revit.
 </details>
 
 <details>
-<summary><b>Before Relievo: India → Saudi Arabia → UAE</b></summary>
+<summary><b>Career: India → Saudi Arabia → UAE</b></summary>
 
 - **India (2023–2024):** interior and architectural BIM, joinery production drawings, parametric families and Dynamo workflows that cut repetitive modelling.
 - **Saudi Arabia (2025):** GFRC shop and fabrication drawings for a major mall and entertainment venues; parametric GRC panel families; Dynamo that places façade panels from coordinates, calculates panels and generates curved façades; Navisworks clash detection.
