@@ -18,7 +18,7 @@ faster and with fewer mistakes.
 | **≈ 11,000** | commits (closed source; they're the green squares below) |
 | **43,909** | tool calls through my own tools on live and test models |
 | **2,700+** | automation scripts run on real Revit / AutoCAD project models |
-| **14** | outside users since October · 27,782 field-data rows |
+| **14** | outside users since October · 26,782 field-data rows |
 | **6,365** | code files across the products, 2,330 of them tests; 4,959 files each declare their one job |
 
 ---
@@ -171,12 +171,14 @@ One Revit add-in, driven from Relievo panels — no ribbon clutter inside Revit.
 
 A few of the tools that grew out of it:
 
-- **pyRevit, ≈ 105,000 lines of Python:** Nexa (NexRe naming engine, TypeForge v4), TypeForge (family types from
-  Excel), TitanTag (auto-tagging), Vernier (measuring), a Revit MCP server
+- **pyRevit, ≈ 76,000 lines of product Python plus ≈ 81,000 lines of tests:** NexRe (rule-based bulk renamer with
+  conflict check and audit trail), TypeForge (family types from Excel and back, with a diff before writing), Titan Tag
+  Engine (auto-tagging), Vernier (reference-based dimensioning)
 - **C# Revit add-ins:** Solidus (solid twin of a model), Stylus, GlyphNote, NexaAddins (2023–2027, MSI), TypeForge,
   Prism, Vernier
-- **Dynamo:** auto-dimensioning, PDF / DWG / NWC export manager, bulk sheet renaming, curtain panels from coordinates,
-  CAD lines to Revit, parametric façades
+- **Dynamo (16 graphs of my own):** AutoDimension (every room's walls, with Python nodes), dimensions between reference
+  planes, bulk sheet renaming, coordinates to parameters, curtain panels calculated and placed from coordinates,
+  parametric façades, Rhino geometry to DirectShape, CAD lines to Revit
 - **Research:** 8,000 AEC tasks rated against Dubai regulations (DM, DCD, DEWA, DBC 2021) to decide what to automate next;
   PARKFIT, a parking-layout engine built on the Dubai Building Code
 </details>
