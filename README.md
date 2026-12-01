@@ -53,6 +53,10 @@ flowchart LR
 
 ## Products
 
+Each has its own page: [Revit](https://github.com/arjun558064-cpu/relievo-revit) ·
+[AutoCAD](https://github.com/arjun558064-cpu/relievo-autocad) · [Rhino](https://github.com/arjun558064-cpu/relievo-rhino) ·
+[Tekla](https://github.com/arjun558064-cpu/relievo-tekla) · [Remote](https://github.com/arjun558064-cpu/relievo-remote-app)
+
 | Product | What it does | Status |
 |---|---|---|
 | **Relievo Revit** | sheets, views, sections, locked 3D details, dimensions on real faces, tags, schedules, shared parameters, families, clash checks, exports, revision clouds | **shipped** · 1.0.3 live, Revit 2022 and 2024–2027 |
