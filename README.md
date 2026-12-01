@@ -3,15 +3,16 @@
 **Registered architect turned automation engineer.** I build **Relievo**: an AI agent that works *inside* Revit,
 AutoCAD, Rhino and Tekla, plus the harness that lets it touch a live project model without breaking it.
 
-I've been automating BIM for over two years: a year in Saudi Arabia, then Dubai, with Dynamo graphs, pyRevit tools
-and Revit API add-ins on real façade, interior and fabrication projects. In June 2026 I started turning all of it into
-one product. Built solo.
+Four years of BIM on real projects — interiors and joinery in India, GFRC façades in Saudi Arabia, GRC façades for a
+landmark resort in the UAE — and over two of them spent automating it with Dynamo, pyRevit and the Revit API. In June
+2026 I started turning all of it into one product. Built solo, alongside full-time work.
 
 <!-- HERO GIF: agent builds a shop-drawing sheet in Revit from an empty sheet, 12 s, anonymised model -->
 
 | | |
 |---:|---|
-| **2+ years** | of BIM automation in Saudi Arabia and the UAE: Dynamo, pyRevit, Revit API |
+| **4 years** | of BIM on real projects in India, Saudi Arabia and the UAE · 2+ of them automating it |
+| **LOD 400–500** | fabrication models: GRC / GFRC panels, brackets, embeds, sockets — modelled, parameter-filled and drawn by code |
 | **1,377** | agent tools: AutoCAD 478 · Revit 431 · Tekla 245 · Rhino 223 |
 | **≈ 11,000** | commits since June 2026 (closed source; they're the green squares below) |
 | **43,909** | tool calls through my own tools on live and test models |
@@ -20,6 +21,18 @@ one product. Built solo.
 | **6,365** | code files across the products, 2,330 of them tests; 4,959 files each declare their one job |
 
 ---
+
+## What I automate
+
+| Workflow | What it does |
+|---|---|
+| **Shop-drawing sheet sets from the model** | views, sections, locked 3D details, dimensions on real faces, labels, title blocks and revision clouds — checked side by side against the client's PDF / CAD until they match |
+| **LOD 400–500 parameter filling** | a client's shared-parameter standard bound to every family and filled from Excel on hundreds of panels and brackets in one run; families renamed to the naming standard, with an audit trail |
+| **7D asset data** | classification codes, element and activity IDs and BIM tags written to every panel and bracket for the client's asset register; IMBUE pushes asset IDs, type data, MEP systems and room inheritance in one undo (in testing) |
+| **Clash and clearance without moving anything** | elements checked against linked models, CSV / HTML reports, clearance cutters, and a before / after fingerprint proving nothing moved |
+| **Parametric fabrication families by API** | brackets that stretch to the structure face, embeds and sockets, inclined panel families with dozens of types |
+| **True-shape façade drawings** | inclined panels straightened into elevations, details and production sheets across Revit and AutoCAD |
+| **Drawing-set control** | revision tables filled, rules checked and sheets captured across whole folders of drawings |
 
 ## How Relievo fits together
 
@@ -59,8 +72,8 @@ Each has its own page: [Revit](https://github.com/arjun558064-cpu/relievo-revit)
 
 | Product | What it does | Status |
 |---|---|---|
-| **Relievo Revit** | sheets, views, sections, locked 3D details, dimensions on real faces, tags, schedules, shared parameters, families, clash checks, exports, revision clouds | **shipped** · 1.0.3 live, Revit 2022 and 2024–2027 |
-| **Relievo AutoCAD** | drawing edits, layers, blocks, revision tables across a whole folder, drawing-rule checks, LISP / C# runs, saved scripts that re-run with no AI | **shipped** · 1.0.1 live |
+| **Relievo Revit** | a shop-drawing engine that plans a sheet around what it must hold, builds it, checks it against sheet rules and learns an existing sheet's layout as a reusable recipe · fabrication families by command (L-brackets, GRC panels, sockets, panels along curves, assembly views) · dimensions on real faces, tags, schedules, parameters, clash and gap checks in mm · a self-test that runs every tool in a throw-away model | **shipped** · 1.0.3 live, Revit 2022 and 2024–2027 |
+| **Relievo AutoCAD** | headless batch across folders of drawings · revision tables · block attributes to Excel and back · drawing checks and comparison with a CSV report · reads closed drawings · saved scripts that re-run with no AI | **shipped** · 1.0.1 live |
 | **Relievo Rhino** | modelling, Grasshopper definitions and components, a personal tool library users grow by chatting | **shipped** · 1.9.18 live |
 | **Relievo Tekla** | STAAD models built into Tekla, rebar, connections, concrete and loads, numbering, drawings, IFC export, preview-then-apply member placement | **beta** |
 | **Relievo MCP Platform** | one core all four apps run on: auth, licence, chat, script rules, library, data transfer between apps | **shipped** inside every installer |
@@ -149,9 +162,13 @@ One Revit add-in, driven from Relievo panels — no ribbon clutter inside Revit.
 </details>
 
 <details>
-<summary><b>Two years of BIM automation before Relievo: Saudi Arabia → Dubai</b></summary>
+<summary><b>Before Relievo: India → Saudi Arabia → UAE</b></summary>
 
-Dynamo, pyRevit and Revit API work on live projects in Saudi Arabia and the UAE. A few of the tools that grew out of it:
+- **India (2023–2024):** interior and architectural BIM, joinery production drawings, parametric families and Dynamo workflows that cut repetitive modelling.
+- **Saudi Arabia (2025):** GFRC shop and fabrication drawings for a major mall and entertainment venues; parametric GRC panel families; Dynamo that places façade panels from coordinates, calculates panels and generates curved façades; Navisworks clash detection.
+- **UAE (Oct 2025 –):** LOD 400–500 GRC façade models, shop, production and IFC deliverables for the factory, automated with the Revit API.
+
+A few of the tools that grew out of it:
 
 - **pyRevit, ≈ 105,000 lines of Python:** Nexa (NexRe naming engine, TypeForge v4), TypeForge (family types from
   Excel), TitanTag (auto-tagging), Vernier (measuring), a Revit MCP server
