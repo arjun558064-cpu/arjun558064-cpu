@@ -26,7 +26,7 @@ one product. Built solo.
 ```mermaid
 flowchart LR
   subgraph Hosts["Host apps"]
-    RV[Revit 2022–2027]
+    RV[Revit 2022, 2024–2027]
     AC[AutoCAD 2021–2027]
     RH[Rhino 8 + Grasshopper]
     TK[Tekla Structures]
@@ -55,7 +55,7 @@ flowchart LR
 
 | Product | What it does | Status |
 |---|---|---|
-| **Relievo Revit** | sheets, views, sections, locked 3D details, dimensions on real faces, tags, schedules, shared parameters, families, clash checks, exports, revision clouds | **shipped** · 1.0.3 live, Revit 2022–2027 |
+| **Relievo Revit** | sheets, views, sections, locked 3D details, dimensions on real faces, tags, schedules, shared parameters, families, clash checks, exports, revision clouds | **shipped** · 1.0.3 live, Revit 2022 and 2024–2027 |
 | **Relievo AutoCAD** | drawing edits, layers, blocks, revision tables across a whole folder, drawing-rule checks, LISP / C# runs, saved scripts that re-run with no AI | **shipped** · 1.0.1 live |
 | **Relievo Rhino** | modelling, Grasshopper definitions and components, a personal tool library users grow by chatting | **shipped** · 1.9.18 live |
 | **Relievo Tekla** | model audit, numbering, drawings, IFC / STAAD to Tekla, preview-then-apply member placement | **beta** |
@@ -107,7 +107,7 @@ One Revit add-in, driven from Relievo panels — no ribbon clutter inside Revit.
 - runtime hooks that refuse destructive commands, and refuse a commit that wasn't built and tested after the last edit
 - mutation "red-proof": every fix must have a test that fails when the fix is undone
 - an ownership register checked by tests: one capability per file, no job with two owners
-- one source tree builds Revit 2022–2027 (.NET Framework 4.8 · .NET 8 · .NET 10)
+- one source tree builds Revit 2022 and 2024–2027 (.NET Framework 4.8 · .NET 8 · .NET 10)
 - headless WPF tests that render real pixels and measure contrast across every theme
 - self-hosted CI runners
 - POLLEX: a desktop-control engine that reads the screen as words (UI Automation) instead of screenshots
