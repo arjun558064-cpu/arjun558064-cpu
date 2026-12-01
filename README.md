@@ -12,12 +12,12 @@ one product. Built solo.
 | | |
 |---:|---|
 | **2+ years** | of BIM automation in Saudi Arabia and the UAE: Dynamo, pyRevit, Revit API |
-| **1,347** | agent tools: Revit 416 · AutoCAD 478 · Tekla 230 · Rhino 223 |
+| **1,377** | agent tools: AutoCAD 478 · Revit 431 · Tekla 245 · Rhino 223 |
 | **≈ 11,000** | commits since June 2026 (closed source; they're the green squares below) |
 | **43,909** | tool calls through my own tools on live and test models |
 | **2,700+** | automation scripts run on real Revit / AutoCAD project models |
 | **14** | outside users since October · 27,782 field-data rows |
-| **45 %** | of the platform's code files are tests |
+| **6,365** | code files across the products, 2,330 of them tests; 4,959 files each declare their one job |
 
 ---
 
@@ -62,13 +62,30 @@ Each has its own page: [Revit](https://github.com/arjun558064-cpu/relievo-revit)
 | **Relievo Revit** | sheets, views, sections, locked 3D details, dimensions on real faces, tags, schedules, shared parameters, families, clash checks, exports, revision clouds | **shipped** · 1.0.3 live, Revit 2022 and 2024–2027 |
 | **Relievo AutoCAD** | drawing edits, layers, blocks, revision tables across a whole folder, drawing-rule checks, LISP / C# runs, saved scripts that re-run with no AI | **shipped** · 1.0.1 live |
 | **Relievo Rhino** | modelling, Grasshopper definitions and components, a personal tool library users grow by chatting | **shipped** · 1.9.18 live |
-| **Relievo Tekla** | model audit, numbering, drawings, IFC / STAAD to Tekla, preview-then-apply member placement | **beta** |
+| **Relievo Tekla** | STAAD models built into Tekla, rebar, connections, concrete and loads, numbering, drawings, IFC export, preview-then-apply member placement | **beta** |
 | **Relievo MCP Platform** | one core all four apps run on: auth, licence, chat, script rules, library, data transfer between apps | **shipped** inside every installer |
 | **Relievo Agent** | one agent loop shared by all four apps: procedures, resumable runs, lessons, action mining | built · live proof pending |
-| **Relievo Remote** | phone ↔ laptop: live screen with touch, open Revit from the phone, follow the agent's chat with before / after stills, notices when a dialog blocks a job | running on my devices |
+| **Relievo Remote** | phone ↔ laptop: live screen with touch and the agent's chat today; next build adds opening Revit from the phone, before / after stills, notices when a dialog blocks a job, phone tools | running on my devices |
 | **CONFLUX** | Rhino → Revit: opens 13,000-object `.3dm` façade and steel models and rebuilds them as Revit families and exact solids (B-rep encoding, arc recovery, curved GRC builder) | used on live façade / steel models |
 | **Relievo desktop + geometry** | standalone 3D app (Stride), GENIX parametric node engine, exact B-rep through OpenCASCADE, panel type system, CGAL geometry referee | R&D |
 | **Licence server + site** | download site, signed licence keys, machine binding, release pipeline | live |
+
+<details>
+<summary><b>What the shared platform does for every app</b></summary>
+
+| Block | What it does |
+|---|---|
+| **Antzy planner** | decides when an ask is a multi-step job, shows a plan card, runs the steps in order — each one only after the step above passed its check |
+| **Task door** | sizes every changing call before it runs (what it will add, change or remove), gives it a risk level, and asks when a saved script changed since it was read |
+| **Link** | live changes between apps on one PC: changesets kept on disk in order, landed as one undo, all or nothing, every write read back |
+| **Revivo** | a one-press doctor for each app: add-in, licence, versions, Windows' "downloaded" mark, the AI's config — and the fixes |
+| **Crash cards** | a crash is shown at the next start; a script that crashed the host cannot run again until you say Got it |
+| **Backups and Teach** | Revit copies the open model before any big call; Teach turns what you did in Revit into steps it can run again |
+| **Headless batch** | AutoCAD runs a whole folder through several background AutoCADs, every check first |
+| **No-clash gate** | in Rhino, a geometry call that would create a clash is held or rolled back |
+| **Voice** | a local voice worker with words you teach it |
+| **Account** | encrypted sign-in, Ed25519-signed licences, a server switch that can turn off a broken feature for everyone |
+</details>
 
 <details>
 <summary><b>The Revit tool suite on Live Link (14 tools, built and tested, live trials running)</b></summary>
@@ -128,7 +145,7 @@ One Revit add-in, driven from Relievo panels — no ribbon clutter inside Revit.
   linked models and stretched flush with zero elements moved; parametric bracket and socket families.
 - **Steel vault and façade models:** large Rhino models brought into Revit through CONFLUX.
 - **What outside users did with it:** levels and grids copied from linked models, base-point elevation changes without
-  moving geometry, NWC export level fixes, revision tables filled across folders of drawings, STAAD and IFC to Tekla.
+  moving geometry, NWC export level fixes, revision tables filled across folders of drawings, STAAD models into Tekla.
 </details>
 
 <details>
