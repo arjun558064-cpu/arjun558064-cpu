@@ -3,8 +3,8 @@
 **Registered architect turned automation engineer.** I build **Relievo**: an AI agent that works *inside* Revit,
 AutoCAD, Rhino and Tekla, plus the harness that lets it touch a live project model without breaking it.
 
-Four years of BIM on real projects — interiors and joinery in India, GFRC façades in Saudi Arabia, large GRC façade
-projects in the UAE — and over two of them spent automating it with Dynamo, pyRevit and the Revit API.
+Four years of BIM on real projects — interiors and joinery in India, GFRC façades in Saudi Arabia (Jawharat Riyadh Mall,
+Saudi Entertainment Ventures), the GRC façade of Wynn Al Marjan Island in the UAE — and over two of them spent automating it with Dynamo, pyRevit and the Revit API.
 Relievo is my own Revit automation project: I built it for my office, and my colleagues use it to produce drawings
 faster and with fewer mistakes.
 
@@ -151,13 +151,13 @@ One Revit add-in, driven from Relievo panels — no ribbon clutter inside Revit.
 <details>
 <summary><b>Production work it was used on</b></summary>
 
-- **Project A — GRC façade panel production drawings:** found why every true-shape panel elevation was wrong (panels
-  raked 9.99°, all 169 elevations 10° off the face); a 99-cell panel-type sheet set, 99 of 99 correct; after a model change
-  100 cells re-dimensioned and re-checked in 41 minutes (≈ 25 s per cell); a 46-type inclined GRC family; Revit sections
-  exported into the AutoCAD production drawings.
-- **Project C — fabrication data:** 72 shared parameters on 968 elements — 69,696 values written in 17 seconds of Revit
-  run time, 0 failures, and a 74-column schedule 3 minutes after starting.
-- **GRC canopy packages, Revit 2022 (3 freelance projects):** sheet sets built from the model until each sheet matched
+- **Wynn Al Marjan Island — GRC façade, model to factory:** found why every true-shape panel elevation was wrong
+  (panels raked 9.99°, all 169 elevations 10° off the face) and ran the production as one AI workflow: a GRC panel
+  factory from CAD, true-shape views, the panel-type sheet set (after a model change, 100 cells re-dimensioned in
+  41 minutes), the fascia panel schedule, and Revit sections exported into the AutoCAD production drawings.
+- **H2 GRC Columns (91002) — fabrication data:** 72 shared parameters on 968 elements — 69,696 values written in
+  17 seconds of Revit run time, 0 failures, and a 74-column schedule 3 minutes after starting.
+- **H2 GRC Canopy (91001) and D1 All-Day-Dining, Revit 2022:** sheet sets built from the model until each sheet matched
   the client's PDF / CAD; 74 shared parameters filled from Excel on 625 elements; 465 brackets clash-checked against the
   linked models and stretched flush with zero elements moved; parametric bracket and socket families.
 - **Steel vault and façade models:** large Rhino models brought into Revit through CONFLUX.
